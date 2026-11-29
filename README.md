@@ -22,6 +22,7 @@ Hands-on work from my **OSINT Analyst Program** (InsAIghts Academy by Penlink, w
 |---|---|---|
 | [PortSwigger: Access Control & Information Disclosure (7 labs)](web-security/portswigger-access-control-info-disclosure.md) | IDOR, forgeable cookies, 2FA bypass, broken API access control, backup-file and `.git` exposure | Browser DevTools, git-dumper, git |
 | [PortSwigger: JWT Authentication Bypass (2 labs)](web-security/portswigger-jwt-authentication-bypass.md) | Unverified signature, `alg: none` acceptance, Base64URL token forging, SOC detection | DevTools Console, jwt.io |
+| [PortSwigger: Information Disclosure in Version Control History](web-security/portswigger-info-disclosure-version-control-history.md) | Exposed `.git`, secrets in commit history, root cause, server-side fix, SOC detection | git-dumper, git |
 
 ## Infrastructure & SOC Labs
 
