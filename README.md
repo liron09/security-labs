@@ -23,6 +23,10 @@ Hands-on work from my **OSINT Analyst Program** (InsAIghts Academy by Penlink, w
 | [PortSwigger: Access Control & Information Disclosure (7 labs)](web-security/portswigger-access-control-info-disclosure.md) | IDOR, forgeable cookies, 2FA bypass, broken API access control, backup-file and `.git` exposure | Browser DevTools, git-dumper, git |
 | [PortSwigger: JWT Authentication Bypass (2 labs)](web-security/portswigger-jwt-authentication-bypass.md) | Unverified signature, `alg: none` acceptance, Base64URL token forging, SOC detection | DevTools Console, jwt.io |
 | [PortSwigger: Information Disclosure in Version Control History](web-security/portswigger-info-disclosure-version-control-history.md) | Exposed `.git`, secrets in commit history, root cause, server-side fix, SOC detection | git-dumper, git |
+| [PortSwigger: Excessive Trust in Client-Side Controls](web-security/portswigger-excessive-trust-client-side-controls.md) | Business logic, client-supplied price tampering | Burp Intercept |
+| [PortSwigger: Inconsistent Security Controls](web-security/portswigger-inconsistent-security-controls.md) | Business logic, privilege escalation via email-domain check gap | Browser, email client |
+| [PortSwigger: Username Enumeration via Different Responses](web-security/portswigger-username-enumeration-different-responses.md) | Authentication, username enumeration, password brute force | Burp Intruder |
+| [PortSwigger: Authentication Bypass via Information Disclosure](web-security/portswigger-authentication-bypass-information-disclosure.md) | Information disclosure, HTTP TRACE, forgeable header spoofing | Burp Repeater, Match and Replace |
 
 ## Infrastructure & SOC Labs
 
