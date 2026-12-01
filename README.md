@@ -29,6 +29,7 @@ Hands-on work from my **OSINT Analyst Program** (InsAIghts Academy by Penlink, w
 | [PortSwigger: Authentication Bypass via Information Disclosure](web-security/portswigger-authentication-bypass-information-disclosure.md) | Information disclosure, HTTP TRACE, forgeable header spoofing | Burp Repeater, Match and Replace |
 | [PortSwigger: Password Reset Broken Logic](web-security/portswigger-password-reset-broken-logic.md) | Authentication, business logic, IDOR in the password-reset flow (token not bound to user) | Burp Proxy, Repeater |
 | [PortSwigger: Broken Brute-Force Protection, IP Block](web-security/portswigger-broken-bruteforce-protection-ip-block.md) | Authentication, logic flaw in brute-force protection, counter reset via interleaved successful logins | Burp Intruder (Pitchfork) |
+| [PortSwigger: Brute-Forcing a Stay-Logged-In Cookie](web-security/portswigger-brute-forcing-stay-logged-in-cookie.md) | Authentication, offline-forgeable persistent cookie (`base64(user:md5(pass))`), payload processing | Burp Intruder (payload processing), Decoder |
 
 ## Infrastructure & SOC Labs
 
