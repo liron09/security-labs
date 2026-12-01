@@ -28,6 +28,7 @@ Hands-on work from my **OSINT Analyst Program** (InsAIghts Academy by Penlink, w
 | [PortSwigger: Username Enumeration via Different Responses](web-security/portswigger-username-enumeration-different-responses.md) | Authentication, username enumeration, password brute force | Burp Intruder |
 | [PortSwigger: Authentication Bypass via Information Disclosure](web-security/portswigger-authentication-bypass-information-disclosure.md) | Information disclosure, HTTP TRACE, forgeable header spoofing | Burp Repeater, Match and Replace |
 | [PortSwigger: Password Reset Broken Logic](web-security/portswigger-password-reset-broken-logic.md) | Authentication, business logic, IDOR in the password-reset flow (token not bound to user) | Burp Proxy, Repeater |
+| [PortSwigger: Broken Brute-Force Protection, IP Block](web-security/portswigger-broken-bruteforce-protection-ip-block.md) | Authentication, logic flaw in brute-force protection, counter reset via interleaved successful logins | Burp Intruder (Pitchfork) |
 
 ## Infrastructure & SOC Labs
 
